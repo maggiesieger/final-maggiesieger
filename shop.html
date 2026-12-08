@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Fizzique</title>
+  <meta name="description" content="Subscribe to the Fizzique soda box. Six unique flavored sodas, a drink recipe book, stickers and gift-ready tissue paper.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Fredoka:wght@400;500&family=Figtree:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.6l3.2 6.7 7.2.9-5.3 5 1.4 7.2L12 17.9l-6.5 3.5 1.4-7.2-5.3-5 7.2-.9z" stroke="currentColor" stroke-width="0" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Fizzique" width="303" height="303"></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="shop.html">Shop</a>
+      <a href="index.html#drinks">Drinks</a>
+      <a href="about.html">About</a>
+      <a class="cart" href="#cart">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="product">
+      <img class="product__img" src="images/hero-box.jpg" alt="The red Fizzique subscription box">
+      <form class="purchase" action="#cart">
+        <h1 class="purchase__title">Subscription Box</h1>
+
+        <label class="visually-hidden" for="amount">Bottle Amount</label>
+        <select class="select select--amount" id="amount" name="amount">
+          <option value="" disabled selected>Bottle Amount</option>
+          <option value="6">6 bottles</option>
+          <option value="12">12 bottles</option>
+        </select>
+
+        <label class="visually-hidden" for="type">Package Type</label>
+        <select class="select select--type" id="type" name="type">
+          <option value="" disabled selected>Package Type</option>
+          <option value="subscription">Subscription</option>
+          <option value="one-time">One-time box</option>
+        </select>
+
+        <fieldset class="plans" style="border:0;margin-left:0;margin-right:0;padding:0;min-width:0">
+          <legend class="visually-hidden">Shipping frequency</legend>
+          <div class="plan">
+            <input type="radio" name="plan" id="plan-monthly" value="monthly" checked>
+            <label for="plan-monthly">
+              <span class="plan__name">Monthly</span>
+              <span class="plan__desc">Ships once every month after billing is successful.</span>
+            </label>
+          </div>
+          <div class="plan">
+            <input type="radio" name="plan" id="plan-quarterly" value="quarterly">
+            <label for="plan-quarterly">
+              <span class="plan__name">Quarterly</span>
+              <span class="plan__desc">Ships once every quarter after billing is successful.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <button class="add-to-cart" type="submit">Add to Cart</button>
+      </form>
+    </section>
+
+    <hr class="divider">
+
+    <section class="included" id="included">
+      <h2 class="included__title">What’s Included</h2>
+      <label class="visually-hidden" for="included-type">Package Type</label>
+      <select class="select select--pill" id="included-type">
+        <option value="" disabled selected>Package Type</option>
+        <option>Monthly</option>
+        <option>Quarterly</option>
+      </select>
+      <div class="included__items">
+      <figure>
+        <img src="images/sodas-six.png" alt="Six bottles of unique flavored soda">
+        <figcaption>Six unique flavored sodas, changes and varies every month.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/recipe-book.jpg" alt="Fizzique drink recipe book">
+        <figcaption>First time box comes with a drink recipe book. New and updated books included without charge.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/stickers.jpg" alt="Fizzique stickers on a wooden table">
+        <figcaption>Small - Medium, easy-peel stickers. Amount and design ranges and varies per month.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/tissue.jpg" alt="Fizzique patterned tissue paper">
+        <figcaption>Specially designed tissue paper, great for gifting.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <h2 class="reviews__title">Reviews</h2>
+      <ul class="reviews__list">
+        <li class="review">
+          <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></div>
+          <h3 class="review__name">Elizabeth C.</h3>
+          <p class="review__text">I look forward to this box every month!</p>
+          <time class="review__date">Oct. 10, 2024</time>
+        </li>
+        <li class="review">
+          <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></div>
+          <h3 class="review__name">Robert K.</h3>
+          <p class="review__text">I love trying all of the unique flavors! It is so much fun!</p>
+          <time class="review__date">May 17, 2025</time>
+        </li>
+        <li class="review">
+          <div class="review__stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></div>
+          <h3 class="review__name">Liam E.</h3>
+          <p class="review__text">The recipe book has a lot of great drinks I love trying!</p>
+          <time class="review__date">June 9, 2026</time>
+        </li>
+      </ul>
+    </section>
+
+    <div class="bottle-band" role="img" aria-label="A row of Fizzique sodas"></div>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <a href="shop.html">Shop</a>
+      <a href="about.html#contact">Contact</a>
+    </nav>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Fizzique" width="303" height="303"></a>
+  </footer>
+</body>
+</html>
