@@ -311,7 +311,7 @@ a { color: inherit; text-decoration: none; }
 
 .bottle-band {
   height: calc(482 * var(--px));
-  background: var(--teal) url("images/bottles-row.png") repeat-x calc(-74 * var(--px)) bottom / auto 100%;
+  background: var(--teal) url("images/webbottomshop.png") repeat-x calc(-74 * var(--px)) bottom / auto 100%;
 }
 
 /* ==========================================================================
