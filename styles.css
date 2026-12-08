@@ -231,7 +231,7 @@ a { color: inherit; text-decoration: none; }
   border: calc(5 * var(--px)) solid var(--blush);
   border-radius: calc(20 * var(--px));
   background: var(--mist);
-  text-align: center;
+  text-align: right;
   cursor: pointer;
 }
 .plan input:checked + label { border-color: var(--red); }
